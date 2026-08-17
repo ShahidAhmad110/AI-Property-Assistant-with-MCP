@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "property-assistant": {
+      "command": "C:\\Windows\\System32\\cmd.exe",
+      "args": [
+        "/c",
+        "C:\\Users\\shahi\\AppData\\Local\\property-mcp\\start.bat"
+      ]
+    }
+  }
+}

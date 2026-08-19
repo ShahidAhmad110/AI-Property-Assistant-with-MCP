@@ -1,3 +1,6 @@
 mcp
 psycopg[binary]
 python-dotenv
+langgraph
+langchain-groq
+langchain-mcp-adapters
